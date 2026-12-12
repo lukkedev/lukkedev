@@ -7,7 +7,7 @@ Developer from Brazil with a degree in **Systems Analysis and Development**. I l
 | Project | What it is | Link |
 | --- | --- | --- |
 | **Dominátro** | Domino roguelike inspired by Balatro, installable as an app (PWA) | [Play](https://dominatro.vercel.app) |
-| [**Sushi's Poker**](https://github.com/LucasPaz0/sushis-poker) | Blind timer and tournament manager for poker nights (PWA) | [Open](https://sushis-poker.vercel.app) |
+| [**Poker dos Amigos**](https://github.com/LucasPaz0/poker-dos-amigos) | Blind timer and tournament manager for poker nights: multiple tables, live sync between phones, TV mode and Pix settle-up, in Portuguese and English (PWA) | [Open](https://poker-dos-amigos-app.vercel.app) |
 | **Ajuste Lingerie** | Catalog landing page for a real lingerie store | [Visit](https://ajustelingerie.com.br) |
 
 ### 🛠️ Tech stack
