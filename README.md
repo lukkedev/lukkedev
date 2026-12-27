@@ -14,8 +14,3 @@ Developer from Brazil with a degree in **Systems Analysis and Development**. I l
 ### 🛠️ Tech stack
 
 [![Tech stack](https://skillicons.dev/icons?i=html,css,js,nodejs,python,java,c,flutter,docker,git,vercel,godot&perline=12)](https://skillicons.dev)
-
-### 📫 Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-paz-a95643262/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucaspaz97803125@gmail.com)
