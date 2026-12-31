@@ -14,4 +14,4 @@ Developer from Brazil with a degree in **Systems Analysis and Development**. I l
 
 ### 🛠️ Tech stack
 
-[![Tech stack](https://skillicons.dev/icons?i=html,css,js,nodejs,python,java,c,flutter,docker,git,vercel,godot&perline=12)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=html,css,js,nodejs,python,java,c,lua,flutter,docker,git,vercel,godot,robloxstudio&perline=14)](https://skillicons.dev)
